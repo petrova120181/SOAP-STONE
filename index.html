@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOAP & STONE - Натуральное мыло и изделия из бетона</title>
+    
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="brand">
+                <h1>SOAP & STONE</h1>
+                <p>Натуральное мыло и изделия из бетона</p>
+            </div>
+            <nav class="nav">
+                <a href="#catalog">Каталог</a>
+                <a href="#about">О бренде</a>
+                <a href="#contacts">Контакты</a>
+                <button class="cart-btn" id="cartButton">Корзина (<span id="cartCount">0</span>)</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный баннер С ИЗОБРАЖЕНИЕМ -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Природная красота в каждой детали</h2>
+                <p>Ручная работа из натуральных материалов для вашего уютного пространства</p>
+                <a href="#catalog" class="btn-hero">Смотреть каталог</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- О бренде -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>О бренде SOAP & STONE</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Меня зовут Елена, и я создаю SOAP & STONE — место, где встречаются натуральность, красота и забота о вашем доме.</p>
+                    <p>Мой путь начался с любви к дизайну интерьера: я искала красивые, тактильные детали для дома, которые создавали бы атмосферу уюта и гармонии. Со временем это увлечение переросло в создание собственных продуктов — сначала мыла, затем изделий из бетона.</p>
+                    <p>В своих работах я сочетаю природные ингредиенты, мягкие фактуры и спокойные формы. Каждый продукт — это честный состав, ручная сборка в небольших партиях и внимание к деталям. Ничего лишнего — только то, что действительно работает и радует глаз.</p>
+                    <p>SOAP & STONE — это не просто товары, а часть вашего ежедневного ритуала заботы о себе и своем пространстве.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Каталог -->
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h2>Каталог</h2>
+            
+            <!-- Кнопки фильтрации -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все товары</button>
+                <button class="filter-btn" data-filter="мыло">Мыло</button>
+                <button class="filter-btn" data-filter="диффузор">Диффузоры</button>
+                <button class="filter-btn" data-filter="свечи">Свечи</button>
+                <button class="filter-btn" data-filter="бетон">Изделия из бетона</button>
+            </div>
+
+            <!-- Сетка товаров -->
+            <div class="products-grid">
+                <!-- Мыло -->
+                <div class="product-card" data-category="мыло">
+    <div class="product-image" data-product-name="Мыло 'Лавандовое'">
+        <img src="images/лавандовое мыло 3.png" alt="Лавандовое мыло" class="product-img">
+    </div>
+    <div class="product-info">
+        <h3>Лавандовое мыло</h3>
+        <p>Натуральное, успокаивающее с экстрактом лаванды</p>
+        <div class="price">350 ₽</div>
+        <div class="product-actions">
+            <button class="view-details" data-product="lavender-soap">Подробнее</button>
+            <button class="add-to-cart" data-id="1" data-name="Лавандовое мыло" data-price="350">В корзину</button>
+        </div>
+    </div>
+</div>
+
+<div class="product-card" data-category="мыло">
+    <div class="product-image" data-product-name="Мыло 'Цитрусовое'">
+        <img src="images/мыло цитрусовое.jpg" alt="Цитрусовое мыло" class="product-img">
+    </div>
+    <div class="product-info">
+        <h3>Цитрусовое мыло</h3>
+        <p>Освежающее, тонизирующее с эфирными маслами цитрусов</p>
+        <div class="price">350 ₽</div>
+        <div class="product-actions">
+            <button class="view-details" data-product="citrus-soap">Подробнее</button>
+            <button class="add-to-cart" data-id="2" data-name="Цитрусовое мыло" data-price="350">В корзину</button>
+        </div>
+    </div>
+</div>
+               <!-- Диффузоры Лаванда-->
+<div class="product-card" data-category="диффузор">
+    <div class="product-image" data-product-name="Диффузор 'Лаванда и ваниль'">
+        <img src="images/диффузор (1).png" alt="Диффузор 'Лаванда и ваниль" class="product-img">
+    </div>
+        <div class="product-info">
+        <h3>Диффузор «Лаванда и ваниль»</h3>
+        <p>Уютный аромат для дома, 60 мл</p>
+        <div class="price">1200 ₽</div>
+        <div class="product-actions">
+            <button class="add-to-cart" data-id="3" data-name="Диффузор «Лаванда и ваниль»" data-price="1200">В корзину</button>
+            <button class="view-details" data-product="lavender-vanilla-diffuser">Подробнее</button>
+        </div>
+    </div>
+</div>
+
+               <!-- Диффузоры Tobacco & Cardamon-->
+<div class="product-card" data-category="диффузор">
+    <div class="product-image" data-product-name="Диффузор 'Tobacco & Cardamon'">
+        <img src="images/диффузор (2).png" alt="Диффузор 'Tobacco & Cardamon" class="product-img">
+    </div>
+        <div class="product-info">
+        <h3>Диффузор «Tobacco & Cardamon»</h3>
+        <p>Уютный аромат для дома, 60 мл</p>
+        <div class="price">1200 ₽</div>
+        <div class="product-actions">
+            <button class="view-details" data-product="Tobacco & Cardamon-diffuser">Подробнее</button>
+            <button class="add-to-cart" data-id="4" data-name="Диффузор «Tobacco & Cardamon»" data-price="1200">В корзину</button>
+        </div>
+    </div>
+</div>
+
+
+
+                   <!-- Остальные товары с аналогичной структурой -->
+ 
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2>Контакты</h2>
+            <div class="contacts-content">
+                <div class="contact-info">
+                    <h3>Свяжитесь со мной</h3>
+                    <p>Я всегда рада ответить на ваши вопросы и помочь с выбором</p>
+                    
+                    <div class="contact-item">
+                        <strong>Телефон / WhatsApp:</strong>
+                        <a href="tel:89313152668">8 (931) 315-26-68</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Telegram:</strong>
+                        <a href="https://t.me/Lena_LightWay" target="_blank">@Lena_LightWay</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Email:</strong>
+                        <a href="mailto:petrova120181@gmail.com">petrova120181@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Режим работы:</strong>
+                        <span>Пн-Пт: 10:00 - 19:00</span>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Напишите мне</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="email" placeholder="Ваш email" required>
+                        <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+                        <button type="submit">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="brand-info">
+                    <h3>SOAP & STONE</h3>
+                    <p>Натуральное мыло и изделия из бетона ручной работы</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#catalog">Каталог</a>
+                    <a href="#about">О бренде</a>
+                    <a href="#contacts">Контакты</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SOAP & STONE. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Корзина</h2>
+                <button class="close-btn" id="closeCart">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems">
+                    <div class="empty-cart">Корзина пуста</div>
+                </div>
+                <div class="cart-total">
+                    Итого: <span id="cartTotal">0</span> ₽
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="continueShopping">Продолжить покупки</button>
+                <button class="btn-primary" id="checkout">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно деталей товара -->
+    <div class="modal" id="productModal">
+        <div class="modal-content product-modal-content">
+            <div class="modal-header">
+                <h2 id="productModalTitle">Детали товара</h2>
+                <button class="close-btn" id="closeProduct">&times;</button>
+            </div>
+            <div class="modal-body" id="productModalBody">
+                <!-- Контент будет заполняться через JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
